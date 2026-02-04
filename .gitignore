@@ -1,0 +1,10 @@
+.DS_Store
+
+# created by this tool
+.worktrees/
+
+# local config / env files (do not commit)
+.env
+.envrc
+.worktree.conf
+
